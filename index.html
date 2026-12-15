@@ -1,0 +1,600 @@
+
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#faf7f2">
+
+    <title>Ngopi Skuy — Project Documentation</title>
+    <meta name="description" content="Ngopi Skuy adalah platform social meetup yang mempertemukan orang-orang untuk ngopi, berbagi cerita, dan membangun koneksi sosial.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        coffee: {
+                            50: '#faf7f2',
+                            100: '#f0e7d9',
+                            200: '#dfcbb1',
+                            300: '#c9a985',
+                            400: '#b38a61',
+                            500: '#956b45',
+                            600: '#785337',
+                            700: '#60422f',
+                            800: '#493326',
+                            900: '#34251d',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-coffee-50 text-coffee-900 font-sans">
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-50 bg-coffee-50/90 backdrop-blur-lg border-b border-coffee-200">
+        <nav class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+
+            <a href="#" class="flex items-center gap-2 font-extrabold text-xl">
+                <span class="text-2xl">☕</span>
+                NGOPI <span class="text-coffee-500">SKUY</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-coffee-700">
+                <a href="#about" class="hover:text-coffee-500">Tentang</a>
+                <a href="#vision" class="hover:text-coffee-500">Visi</a>
+                <a href="#features" class="hover:text-coffee-500">Fitur</a>
+                <a href="#principles" class="hover:text-coffee-500">Prinsip</a>
+                <a href="#roadmap" class="hover:text-coffee-500">Roadmap</a>
+            </div>
+
+            <a href="https://github.com/"
+               class="hidden md:inline-flex px-4 py-2 bg-coffee-800 text-white rounded-full text-sm font-semibold hover:bg-coffee-700 transition">
+                GitHub
+            </a>
+
+            <button id="menuButton" class="md:hidden text-2xl" aria-label="Buka menu">
+                ☰
+            </button>
+        </nav>
+
+        <div id="mobileMenu" class="hidden md:hidden px-6 pb-5 space-y-4 text-sm">
+            <a href="#about" class="block">Tentang</a>
+            <a href="#vision" class="block">Visi</a>
+            <a href="#features" class="block">Fitur</a>
+            <a href="#principles" class="block">Prinsip</a>
+            <a href="#roadmap" class="block">Roadmap</a>
+        </div>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="max-w-7xl mx-auto px-6 py-24 md:py-36">
+
+        <div class="max-w-3xl mx-auto text-center">
+
+            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-coffee-100 text-coffee-700 text-sm font-semibold">
+                ☕ Social Meetup Platform
+            </span>
+
+            <h1 class="mt-8 text-5xl md:text-7xl font-extrabold tracking-tight leading-tight">
+                Semua orang
+                <span class="text-coffee-500">berhak</span>
+                punya teman ngopi.
+            </h1>
+
+            <p class="mt-8 text-lg md:text-xl text-coffee-600 leading-relaxed">
+                Sebuah ruang untuk bertemu orang baru, berbagi cerita,
+                membangun pertemanan, dan menikmati kebersamaan
+                tanpa memandang kondisi ekonomi maupun latar belakang.
+            </p>
+
+            <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#about"
+                   class="px-8 py-4 rounded-full bg-coffee-800 text-white font-semibold hover:bg-coffee-700 transition">
+                    Kenali Ngopi Skuy
+                </a>
+
+                <a href="#features"
+                   class="px-8 py-4 rounded-full border border-coffee-300 font-semibold hover:bg-coffee-100 transition">
+                    Jelajahi Fitur
+                </a>
+            </div>
+
+            <p class="mt-12 text-sm text-coffee-500 italic">
+                "A little coffee. A little conversation. A little less lonely."
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="bg-white py-24 border-y border-coffee-100">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <div class="max-w-2xl">
+                <span class="text-sm font-bold uppercase tracking-widest text-coffee-500">
+                    About the Project
+                </span>
+
+                <h2 class="mt-4 text-3xl md:text-4xl font-extrabold">
+                    Kenapa Ngopi Skuy dibuat?
+                </h2>
+
+                <p class="mt-6 text-coffee-600 leading-relaxed">
+                    Tidak semua orang memiliki teman untuk sekadar pergi
+                    ke kedai kopi. Ada yang merasa kesepian, mengalami
+                    burnout, baru pindah ke lingkungan baru, atau hanya
+                    ingin mengobrol dengan seseorang.
+                </p>
+
+                <p class="mt-4 text-coffee-600 leading-relaxed">
+                    Di sisi lain, keterbatasan ekonomi juga dapat membuat
+                    seseorang merasa sulit untuk ikut bersosialisasi.
+                    Bahkan aktivitas sederhana seperti ngopi terkadang
+                    terasa menjadi sesuatu yang mahal.
+                </p>
+
+                <p class="mt-4 text-coffee-600 leading-relaxed">
+                    Ngopi Skuy hadir untuk membantu mempertemukan
+                    orang-orang melalui aktivitas sederhana dan
+                    menyenangkan: ngopi bersama.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 mt-16">
+
+                <div class="p-7 rounded-2xl bg-coffee-50">
+                    <span class="text-3xl">🫂</span>
+                    <h3 class="mt-5 font-bold text-xl">Kesepian</h3>
+                    <p class="mt-3 text-sm text-coffee-600 leading-relaxed">
+                        Membantu orang menemukan teman untuk mengobrol
+                        dan melakukan aktivitas bersama.
+                    </p>
+                </div>
+
+                <div class="p-7 rounded-2xl bg-coffee-50">
+                    <span class="text-3xl">💰</span>
+                    <h3 class="mt-5 font-bold text-xl">Keterbatasan Ekonomi</h3>
+                    <p class="mt-3 text-sm text-coffee-600 leading-relaxed">
+                        Membuka kesempatan bersosialisasi dengan
+                        berbagai pilihan anggaran, termasuk gratis.
+                    </p>
+                </div>
+
+                <div class="p-7 rounded-2xl bg-coffee-50">
+                    <span class="text-3xl">🌱</span>
+                    <h3 class="mt-5 font-bold text-xl">Koneksi Sosial</h3>
+                    <p class="mt-3 text-sm text-coffee-600 leading-relaxed">
+                        Menciptakan kesempatan untuk mengenal orang
+                        baru dan membangun komunitas.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- VISION -->
+    <section id="vision" class="py-24">
+
+        <div class="max-w-5xl mx-auto px-6 text-center">
+
+            <span class="text-sm font-bold uppercase tracking-widest text-coffee-500">
+                Our Vision
+            </span>
+
+            <h2 class="mt-5 text-3xl md:text-5xl font-extrabold leading-tight">
+                Menciptakan ruang sosial yang
+                <span class="text-coffee-500">inklusif</span>
+                untuk semua orang.
+            </h2>
+
+            <p class="mt-8 max-w-2xl mx-auto text-coffee-600 leading-relaxed">
+                Kami percaya bahwa setiap orang berhak mendapatkan
+                kesempatan untuk bersosialisasi, menemukan teman,
+                dan merasakan kebersamaan tanpa harus memiliki
+                kondisi ekonomi tertentu.
+            </p>
+
+            <div class="mt-14 p-8 md:p-12 rounded-3xl bg-coffee-800 text-white">
+
+                <p class="text-2xl md:text-3xl font-bold leading-relaxed">
+                    "Yang mahal itu kopinya boleh,
+                    tetapi pertemanannya jangan dibuat mahal."
+                </p>
+
+                <p class="mt-5 text-coffee-200 text-sm">
+                    — Ngopi Skuy
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FEATURES -->
+    <section id="features" class="bg-white py-24 border-y border-coffee-100">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <div class="text-center max-w-2xl mx-auto">
+                <span class="text-sm font-bold uppercase tracking-widest text-coffee-500">
+                    Core Features
+                </span>
+
+                <h2 class="mt-4 text-3xl md:text-4xl font-extrabold">
+                    Apa yang bisa dilakukan?
+                </h2>
+
+                <p class="mt-5 text-coffee-600">
+                    Fitur yang dirancang untuk memudahkan semua orang
+                    menikmati pengalaman sosial yang nyaman.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-16">
+
+                <div class="p-7 border border-coffee-200 rounded-2xl hover:shadow-lg transition">
+                    <span class="text-3xl">📍</span>
+                    <h3 class="mt-5 text-xl font-bold">Coffee Meetup</h3>
+                    <p class="mt-3 text-sm text-coffee-600 leading-relaxed">
+                        Membuat agenda ngopi berdasarkan lokasi,
+                        tanggal, waktu, dan kapasitas peserta.
+                    </p>
+                </div>
+
+                <div class="p-7 border border-coffee-200 rounded-2xl hover:shadow-lg transition">
+                    <span class="text-3xl">👥</span>
+                    <h3 class="mt-5 text-xl font-bold">Join Meetup</h3>
+                    <p class="mt-3 text-sm text-coffee-600 leading-relaxed">
+                        Bergabung dengan agenda orang lain dan
+                        bertemu teman baru.
+                    </p>
+                </div>
+
+                <div class="p-7 border border-coffee-200 rounded-2xl hover:shadow-lg transition">
+                    <span class="text-3xl">💸</span>
+                    <h3 class="mt-5 text-xl font-bold">Budget Friendly</h3>
+                    <p class="mt-3 text-sm text-coffee-600 leading-relaxed">
+                        Menentukan batas anggaran meetup,
+                        termasuk pilihan aktivitas gratis.
+                    </p>
+                </div>
+
+                <div class="p-7 border border-coffee-200 rounded-2xl hover:shadow-lg transition">
+                    <span class="text-3xl">🚭</span>
+                    <h3 class="mt-5 text-xl font-bold">Smoke Preference</h3>
+                    <p class="mt-3 text-sm text-coffee-600 leading-relaxed">
+                        Memilih lingkungan bebas asap rokok,
+                        area merokok terpisah, atau preferensi lainnya.
+                    </p>
+                </div>
+
+                <div class="p-7 border border-coffee-200 rounded-2xl hover:shadow-lg transition">
+                    <span class="text-3xl">🤝</span>
+                    <h3 class="mt-5 text-xl font-bold">Meetup Preference</h3>
+                    <p class="mt-3 text-sm text-coffee-600 leading-relaxed">
+                        Memilih komposisi peserta, seperti campuran,
+                        sesama laki-laki, atau sesama perempuan.
+                    </p>
+                </div>
+
+                <div class="p-7 border border-coffee-200 rounded-2xl hover:shadow-lg transition">
+                    <span class="text-3xl">💬</span>
+                    <h3 class="mt-5 text-xl font-bold">Social Connection</h3>
+                    <p class="mt-3 text-sm text-coffee-600 leading-relaxed">
+                        Mengenal orang baru melalui percakapan,
+                        minat, dan aktivitas bersama.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PRINCIPLES -->
+    <section id="principles" class="py-24">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <div class="max-w-2xl">
+                <span class="text-sm font-bold uppercase tracking-widest text-coffee-500">
+                    Our Principles
+                </span>
+
+                <h2 class="mt-4 text-3xl md:text-4xl font-extrabold">
+                    Prinsip yang kami pegang.
+                </h2>
+            </div>
+
+            <div class="mt-12 space-y-5">
+
+                <div class="flex gap-5 p-6 rounded-2xl bg-white border border-coffee-100">
+                    <span class="text-2xl">🌍</span>
+                    <div>
+                        <h3 class="font-bold text-lg">Inklusivitas</h3>
+                        <p class="mt-2 text-sm text-coffee-600">
+                            Terbuka bagi semua orang tanpa memandang
+                            latar belakang sosial dan ekonomi.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-5 p-6 rounded-2xl bg-white border border-coffee-100">
+                    <span class="text-2xl">❤️</span>
+                    <div>
+                        <h3 class="font-bold text-lg">Saling Menghargai</h3>
+                        <p class="mt-2 text-sm text-coffee-600">
+                            Tidak menghakimi, merendahkan, melecehkan,
+                            atau melakukan diskriminasi.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-5 p-6 rounded-2xl bg-white border border-coffee-100">
+                    <span class="text-2xl">🛡️</span>
+                    <div>
+                        <h3 class="font-bold text-lg">Keamanan</h3>
+                        <p class="mt-2 text-sm text-coffee-600">
+                            Mengutamakan keselamatan melalui verifikasi,
+                            pelaporan, pemblokiran, dan panduan meetup aman.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-5 p-6 rounded-2xl bg-white border border-coffee-100">
+                    <span class="text-2xl">☕</span>
+                    <div>
+                        <h3 class="font-bold text-lg">Kebersamaan</h3>
+                        <p class="mt-2 text-sm text-coffee-600">
+                            Mendorong interaksi sosial yang sehat
+                            tanpa tekanan finansial.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SAFETY -->
+    <section class="bg-coffee-100 py-24">
+
+        <div class="max-w-5xl mx-auto px-6">
+
+            <div class="text-center">
+                <span class="text-sm font-bold uppercase tracking-widest text-coffee-600">
+                    Safety & Responsibility
+                </span>
+
+                <h2 class="mt-4 text-3xl md:text-4xl font-extrabold">
+                    Kenyamanan dan keselamatan adalah prioritas.
+                </h2>
+
+                <p class="mt-6 max-w-2xl mx-auto text-coffee-700 leading-relaxed">
+                    Ngopi Skuy ingin menjadi ruang sosial yang aman.
+                    Setiap pengguna memiliki tanggung jawab untuk
+                    menghormati batasan dan kenyamanan orang lain.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 mt-12">
+
+                <div class="bg-white p-7 rounded-2xl">
+                    <h3 class="font-bold text-xl">Keamanan Meetup</h3>
+                    <ul class="mt-5 space-y-3 text-sm text-coffee-600">
+                        <li>✓ Utamakan tempat umum.</li>
+                        <li>✓ Sediakan fitur report dan block.</li>
+                        <li>✓ Tampilkan informasi meetup secara transparan.</li>
+                        <li>✓ Hormati persetujuan setiap peserta.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-7 rounded-2xl">
+                    <h3 class="font-bold text-xl">Dukungan Sosial</h3>
+                    <ul class="mt-5 space-y-3 text-sm text-coffee-600">
+                        <li>✓ Bangun lingkungan yang tidak menghakimi.</li>
+                        <li>✓ Dorong percakapan yang saling menghargai.</li>
+                        <li>✓ Sediakan informasi bantuan profesional.</li>
+                        <li>✓ Jangan menggantikan layanan kesehatan mental.</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <p class="mt-8 text-center text-sm text-coffee-700 leading-relaxed">
+                Ngopi Skuy merupakan platform social meetup,
+                bukan layanan medis, psikologis, atau penanganan krisis.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- ROADMAP -->
+    <section id="roadmap" class="py-24">
+
+        <div class="max-w-5xl mx-auto px-6">
+
+            <div class="text-center">
+                <span class="text-sm font-bold uppercase tracking-widest text-coffee-500">
+                    Development Roadmap
+                </span>
+
+                <h2 class="mt-4 text-3xl md:text-4xl font-extrabold">
+                    Perjalanan Ngopi Skuy.
+                </h2>
+            </div>
+
+            <div class="mt-16 space-y-8">
+
+                <div class="flex gap-6">
+                    <div class="w-12 h-12 shrink-0 rounded-full bg-coffee-800 text-white flex items-center justify-center font-bold">
+                        01
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold">Project Foundation</h3>
+                        <p class="mt-2 text-coffee-600 text-sm">
+                            Menentukan visi, misi, identitas produk,
+                            dan kebutuhan pengguna.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <div class="w-12 h-12 shrink-0 rounded-full bg-coffee-200 text-coffee-900 flex items-center justify-center font-bold">
+                        02
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold">UI/UX & Product Design</h3>
+                        <p class="mt-2 text-coffee-600 text-sm">
+                            Merancang pengalaman pengguna dan alur
+                            utama aplikasi.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <div class="w-12 h-12 shrink-0 rounded-full bg-coffee-200 text-coffee-900 flex items-center justify-center font-bold">
+                        03
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold">Development</h3>
+                        <p class="mt-2 text-coffee-600 text-sm">
+                            Membangun backend, frontend, database,
+                            dan sistem keamanan.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <div class="w-12 h-12 shrink-0 rounded-full bg-coffee-200 text-coffee-900 flex items-center justify-center font-bold">
+                        04
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold">Testing & Community</h3>
+                        <p class="mt-2 text-coffee-600 text-sm">
+                            Pengujian aplikasi dan validasi dengan
+                            calon pengguna.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <div class="w-12 h-12 shrink-0 rounded-full bg-coffee-200 text-coffee-900 flex items-center justify-center font-bold">
+                        05
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold">Launch</h3>
+                        <p class="mt-2 text-coffee-600 text-sm">
+                            Meluncurkan Ngopi Skuy dan mengembangkan
+                            komunitas secara bertahap.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CTA -->
+    <section class="px-6 pb-24">
+
+        <div class="max-w-6xl mx-auto rounded-3xl bg-coffee-800 text-white px-8 py-16 md:p-20 text-center">
+
+            <span class="text-4xl">☕</span>
+
+            <h2 class="mt-6 text-3xl md:text-5xl font-extrabold">
+                Yuk, jangan ngopi sendirian.
+            </h2>
+
+            <p class="mt-6 max-w-xl mx-auto text-coffee-200 leading-relaxed">
+                Satu cangkir kopi mungkin sederhana,
+                tetapi sebuah pertemanan bisa berarti banyak.
+            </p>
+
+            <a href="#about"
+               class="inline-flex mt-10 px-8 py-4 bg-coffee-50 text-coffee-900 rounded-full font-bold hover:bg-white transition">
+                Kenali Misi Kami
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="border-t border-coffee-200">
+
+        <div class="max-w-7xl mx-auto px-6 py-10">
+
+            <div class="flex flex-col md:flex-row justify-between gap-8">
+
+                <div>
+                    <h3 class="font-extrabold text-xl">
+                        ☕ NGOPI SKUY
+                    </h3>
+
+                    <p class="mt-3 text-sm text-coffee-600 max-w-sm">
+                        Membangun koneksi sosial melalui aktivitas
+                        sederhana dan kebersamaan.
+                    </p>
+                </div>
+
+                <div class="text-sm text-coffee-600">
+                    <p class="font-bold text-coffee-900 mb-3">Documentation</p>
+                    <a href="#about" class="block mb-2 hover:text-coffee-500">About</a>
+                    <a href="#features" class="block mb-2 hover:text-coffee-500">Features</a>
+                    <a href="#principles" class="block hover:text-coffee-500">Principles</a>
+                </div>
+
+            </div>
+
+            <div class="mt-10 pt-6 border-t border-coffee-200 flex flex-col sm:flex-row justify-between gap-3 text-xs text-coffee-500">
+                <p>© <span id="year"></span> Ngopi Skuy. All rights reserved.</p>
+                <p>Made with ☕ and a little hope.</p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script>
+        const menuButton = document.getElementById('menuButton');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        document.getElementById('year').textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>
